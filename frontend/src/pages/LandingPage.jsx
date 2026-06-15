@@ -479,7 +479,7 @@ function Footer() {
         </div>
         <div className="flex items-center gap-5">
           <span className="text-xs text-text-muted font-medium">Team Matrixx</span>
-          <a href="https://github.com/tarun7kumar/CampusFlow" target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-text-secondary hover:text-terracotta transition-colors flex items-center gap-1.5">
+          <a href="https://github.com/Rahul-Matrixx" target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-text-secondary hover:text-terracotta transition-colors flex items-center gap-1.5">
             <ExternalLink size={12} /> GitHub
           </a>
         </div>
